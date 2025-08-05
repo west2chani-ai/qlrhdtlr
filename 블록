@@ -1,0 +1,13 @@
+{
+  "id": "abcd1",
+  "x": 100,
+  "y": 100,
+  "type": "calc_operation",
+  "params": [
+    { "type": "number", "params": [2] },
+    { "type": "number", "params": [3] },
+    null,
+    "pow"
+  ],
+  "statements": []
+}
